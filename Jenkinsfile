@@ -11,7 +11,7 @@ userRemoteConfigs: [[url: 'https://github.com/pgnaik/HelloJenkins1.git']])
 stage('Build') {
 steps {
 git 'https://github.com/pgnaik/HelloJenkins1.git'
-bat '''javac HelloJenkins.java
+sh '''javac HelloJenkins.java
 java HelloJenkins'''
 }
 }
